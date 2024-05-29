@@ -2,7 +2,7 @@ Az alkalmazás gépelt jegyzetek tárolására, megosztására, törlésére has
 
 
 ## Felhasznált eszközök
-***
+
 * flask
 * (Flask-SQLAlchemy)
 * (flask-login)
@@ -11,7 +11,7 @@ Az alkalmazás gépelt jegyzetek tárolására, megosztására, törlésére has
 * HTML,CSS
 
 ## Funkciók
-***
+
 * Regisztráció/bejelentkezés
 * Jegyzet felvétel
 * Jegyzet törlése

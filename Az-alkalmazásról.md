@@ -10,7 +10,7 @@ Az alkalmazás gépelt jegyzetek tárolására, megosztására, törlésére has
 * javascript
 * HTML,CSS
 
-##Funkciók
+## Funkciók
 ***
 * Regisztráció/bejelentkezés
 * Jegyzet felvétel
